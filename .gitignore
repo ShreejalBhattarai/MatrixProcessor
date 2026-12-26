@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Vivado output
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/
+*.gen/
+.Xil/
+*.jou
+*.log
+*.str
